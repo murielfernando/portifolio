@@ -1,24 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Converse com a IA de Muriel Gehrke e receba respostas rápidas para o seu projeto.">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <title>IA | Muriel Gehrke</title>
 </head>
+
 <body>
-    <form action="https://formspree.io" method="POST">
-            <div class="input-box">
-                <input type="text" name="nome" placeholder="Seu Nome Completo" required>
-                <input type="email" name="email" placeholder="Seu E-mail" required>
+    <header class="header">
+        <a href="index.html" class="logo">Muriel<span>.</span></a>
+        <nav class="navbar">
+            <a href="index.html">Portfólio</a>
+            <a href="index.html#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main class="ia-page">
+        <section class="ia-hero">
+            <div class="ia-hero-content">
+                <span class="eyebrow">Inteligência Artificial</span>
+                <h1>Converse com minha IA</h1>
+                <p>Envie seu email e descreva sua ideia para receber uma resposta clara e objetiva em poucos segundos.
+                </p>
             </div>
-            <div class="input-box">
-                <input type="text" name="assunto" placeholder="Assunto da Mensagem" required>
+            <div class="ia-card">
+                <h2>Resposta da IA</h2>
+                <section class="ia-response">
+                    <div class="response-card terminal-card">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                            <span class="terminal-title">IA Console</span>
+                        </div>
+                        <div id="texto-post" class="response-card terminal-body">Mande uma mensagem para a IA...</div>
+                    </div>
+                </section>
+                <form id="meu-form">
+                    <div class="field-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="seu.email@exemplo.com" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="message">Mensagem</label>
+                        <textarea id="message" name="mensagem"
+                            placeholder="Conte sobre o seu projeto, ideia ou dúvida..." rows="8" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Enviar para a IA</button>
+                </form>
             </div>
-            <textarea name="mensagem" cols="30" rows="10" placeholder="Sua Mensagem" required></textarea>
-            <button type="submit" class="btn">Enviar Mensagem</button>
-        </form> 
-         <script>
+        </section>
+
+    </main>
+
+    <footer class="footer footer-alt">
+        <p>Muriel Gehrke | IA rápida e profissional</p>
+    </footer>
+
+    <script>
         const form = document.getElementById('meu-form');
         const textoPost = document.getElementById('texto-post');
 
@@ -45,4 +89,5 @@
         });
     </script>
 </body>
+
 </html>
